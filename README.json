@@ -208,7 +208,7 @@
                     "open_issues": 8,
                     "owner": "nari-labs",
                     "repo": "nari-llama.cpp",
-                    "stars": 53,
+                    "stars": 61,
                     "topics": [
                       "cuda",
                       "gguf",
@@ -454,7 +454,7 @@
                     "open_issues": 4,
                     "owner": "milatechtransfer",
                     "repo": "heams",
-                    "stars": 9,
+                    "stars": 10,
                     "topics": [
                       "agent-memory",
                       "ai-agents",
@@ -501,7 +501,7 @@
                         "open_issues": 33,
                         "owner": "ZTE-AICloud",
                         "repo": "Co-Sight",
-                        "stars": 1131,
+                        "stars": 1132,
                         "topics": [
                           "agent",
                           "aicloud",
@@ -856,7 +856,7 @@
                         "open_issues": 2,
                         "owner": "THU-Agent",
                         "repo": "Coca-cola",
-                        "stars": 21,
+                        "stars": 22,
                         "topics": []
                       },
                       "first_seen": "2026-11-13T11:20:00.465Z"
@@ -933,7 +933,7 @@
                         "open_issues": 1,
                         "owner": "XMUDeepLIT",
                         "repo": "EvoMemState",
-                        "stars": 35,
+                        "stars": 36,
                         "topics": [
                           "agent-memory",
                           "memory-state",
@@ -1416,7 +1416,7 @@
                         "open_issues": 0,
                         "owner": "ifm-ai",
                         "repo": "xllm-loop",
-                        "stars": 69,
+                        "stars": 70,
                         "topics": []
                       },
                       "first_seen": "2026-10-23T08:43:17.185Z"
@@ -1542,7 +1542,7 @@
                         "open_issues": 0,
                         "owner": "MCG-NJU",
                         "repo": "VideoJev",
-                        "stars": 322,
+                        "stars": 321,
                         "topics": []
                       },
                       "first_seen": "2026-10-23T08:43:17.185Z"
@@ -1754,7 +1754,7 @@
                         "open_issues": 2,
                         "owner": "fudan-generative-vision",
                         "repo": "Remory",
-                        "stars": 825,
+                        "stars": 826,
                         "topics": [
                           "context-compaction",
                           "inference",
@@ -1864,7 +1864,7 @@
                         "open_issues": 5,
                         "owner": "MCG-NJU",
                         "repo": "OneStreamer",
-                        "stars": 254,
+                        "stars": 255,
                         "topics": []
                       },
                       "first_seen": "2026-10-23T08:43:17.185Z"
@@ -1888,7 +1888,7 @@
                         "id": 1145032762,
                         "language": "Python",
                         "license": "Apache-2.0",
-                        "last_commit": "2026-11-28T06:06:34Z",
+                        "last_commit": "2026-11-29T07:33:39Z",
                         "open_issues": 2,
                         "owner": "CURRENTF",
                         "repo": "SparseEngine",
@@ -2029,7 +2029,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T12:04:37.048Z",
+    "last_updated": "2026-11-29T12:17:45.142Z",
     "original_repository_info": {
       "archived": false,
       "description": "📰 Must-read papers and blogs on LLM based Long Context Modeling 🔥",
