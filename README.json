@@ -72,7 +72,7 @@
                     "language": "Python",
                     "license": "Apache-2.0",
                     "last_commit": "2026-11-30T18:26:42Z",
-                    "open_issues": 0,
+                    "open_issues": 1,
                     "owner": "CeeZh",
                     "repo": "DeLoVi",
                     "stars": 1,
@@ -120,11 +120,11 @@
                     "id": 1462486606,
                     "language": "Python",
                     "license": "Apache-2.0",
-                    "last_commit": "2026-12-01T06:26:22Z",
+                    "last_commit": "2026-12-01T22:15:40Z",
                     "open_issues": 0,
                     "owner": "thomaszhang2661",
                     "repo": "kv4-hopper",
-                    "stars": 7,
+                    "stars": 10,
                     "topics": [
                       "cuda",
                       "hopper",
@@ -216,7 +216,7 @@
                     "open_issues": 10,
                     "owner": "nari-labs",
                     "repo": "nari-llama.cpp",
-                    "stars": 68,
+                    "stars": 70,
                     "topics": [
                       "cuda",
                       "gguf",
@@ -462,7 +462,7 @@
                     "open_issues": 4,
                     "owner": "milatechtransfer",
                     "repo": "heams",
-                    "stars": 10,
+                    "stars": 11,
                     "topics": [
                       "agent-memory",
                       "ai-agents",
@@ -509,7 +509,7 @@
                         "open_issues": 33,
                         "owner": "ZTE-AICloud",
                         "repo": "Co-Sight",
-                        "stars": 1137,
+                        "stars": 1139,
                         "topics": [
                           "agent",
                           "aicloud",
@@ -790,8 +790,8 @@
                         "id": 1436532113,
                         "language": "Python",
                         "license": "Apache-2.0",
-                        "last_commit": "2026-11-10T00:24:47Z",
-                        "open_issues": 1,
+                        "last_commit": "2026-12-03T00:20:09Z",
+                        "open_issues": 2,
                         "owner": "Zyphra",
                         "repo": "zyfa",
                         "stars": 5,
@@ -864,7 +864,7 @@
                         "open_issues": 2,
                         "owner": "THU-Agent",
                         "repo": "Coca-cola",
-                        "stars": 23,
+                        "stars": 24,
                         "topics": []
                       },
                       "first_seen": "2026-11-13T11:20:00.465Z"
@@ -1480,7 +1480,7 @@
                         "open_issues": 0,
                         "owner": "ant-intl",
                         "repo": "BizAgentBench",
-                        "stars": 192,
+                        "stars": 199,
                         "topics": []
                       },
                       "first_seen": "2026-10-23T08:43:17.185Z"
@@ -1550,7 +1550,7 @@
                         "open_issues": 0,
                         "owner": "MCG-NJU",
                         "repo": "VideoJev",
-                        "stars": 323,
+                        "stars": 324,
                         "topics": []
                       },
                       "first_seen": "2026-10-23T08:43:17.185Z"
@@ -1762,7 +1762,7 @@
                         "open_issues": 2,
                         "owner": "fudan-generative-vision",
                         "repo": "Remory",
-                        "stars": 869,
+                        "stars": 900,
                         "topics": [
                           "context-compaction",
                           "inference",
@@ -1896,11 +1896,11 @@
                         "id": 1145032762,
                         "language": "Python",
                         "license": "Apache-2.0",
-                        "last_commit": "2026-11-29T07:33:39Z",
+                        "last_commit": "2026-12-02T06:37:21Z",
                         "open_issues": 2,
                         "owner": "CURRENTF",
                         "repo": "SparseEngine",
-                        "stars": 113,
+                        "stars": 114,
                         "topics": []
                       },
                       "first_seen": "2026-10-23T08:43:17.185Z"
@@ -2037,7 +2037,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-01T21:43:08.987Z",
+    "last_updated": "2026-12-03T02:49:51.743Z",
     "original_repository_info": {
       "archived": false,
       "description": "📰 Must-read papers and blogs on LLM based Long Context Modeling 🔥",
